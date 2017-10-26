@@ -2,7 +2,7 @@
 
 The first paper we will read is the following:
 
-- Kwac, Jungsuk, June Flora, and Ram Rajagopal. "Household energy consumption segmentation using hourly data." *IEEE Transactions on Smart Grid*, no. 1 (2014): 420-430.
+- Kwac, Jungsuk, June Flora, and Ram Rajagopal. "Household energy consumption segmentation using hourly data." *IEEE Transactions on Smart Grid*, no. 1 (2014): 420-430. [PDF](http://ieeexplore.ieee.org/abstract/document/6693793/)
 
 Below are some references that you may find interesting for understanding the methods used in the paper.
 
