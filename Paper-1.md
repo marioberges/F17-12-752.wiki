@@ -13,5 +13,5 @@ Below are some references that you may find interesting for understanding the me
 
 #### k-Means Clustering
 
-* [Chapter 14.3](http://statweb.stanford.edu/~tibs/ElemStatLearn/printings/ESLII_print10.pdf) from The Elements of Statistical Learning, by Trevor Hastie, Robert Tibshirani and Jerome Friedman (this is the book I'm recommending for the course).
+* [Chapter 14.3](https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf) from The Elements of Statistical Learning, by Trevor Hastie, Robert Tibshirani and Jerome Friedman (this is the book I'm recommending for the course).
 * [Lecture Notes on Clustering](http://www.stat.cmu.edu/~ryantibs/advmethods/notes/clustering.pdf) from the Advanced Methods for Data Analysis (36-608) in CMU (coincidentally taught by Robert Tibshirani's son).
