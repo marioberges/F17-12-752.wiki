@@ -14,3 +14,4 @@ Below are some references that you may find interesting for understanding the me
 #### Hidden Markov Models 
 
 * [An Introduction to Hidden Markov Models](http://ieeexplore.ieee.org/abstract/document/1165342/?reload=true): This is the best introductory text out there, in my opinion, for learning about HMMs. It's by Rabiner, Lawrence, and B. Juang., published back in 1986. 
+* [Chapter 8.5: The EM Algorithm](https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf): This may be required/useful for understanding HMMs.
