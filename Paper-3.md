@@ -1,4 +1,4 @@
-# Paper \#1
+# Paper \#3
 
 The third "paper" is actually a combination of two papers:
 

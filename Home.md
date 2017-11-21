@@ -8,3 +8,4 @@ Check back here to see updates as the course progresses.
 
 * *[Paper \#1](Paper-1)*
 * *[Paper \#2](Paper-2)*
+* *[Paper \#3](Paper-3)*
